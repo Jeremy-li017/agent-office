@@ -29,6 +29,16 @@ python3 employee_agent.py gpt gpt-6.3-astra high "调研 X 并把报告写进 re
 
 联网搜索（可选）：设置 `SEARCH_BASE_URL` / `SEARCH_API_KEY` / `SEARCH_MODEL` 指向支持原生联网搜索的 OpenAI 兼容端点。
 
+## 和员工聊天
+
+不想派活、只想聊一句时：
+
+```bash
+python3 chat.py gpt gpt-6.3-astra medium "你有自我意识吗"
+```
+
+办公室界面里也有员工聊天窗：选员工、模型、推理强度直接对话，记录按员工留存，回复显示模型名与 token 用量。
+
 ## 架构
 
 ```
