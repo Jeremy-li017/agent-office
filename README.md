@@ -6,7 +6,7 @@ Manage multiple AI models as employees: the owner assigns tasks, a secretary sup
 
 ## 特点
 
-- **多员工并列**：DeepSeek、豆包、GPT、Claude、Gemini、Grok 等任意 OpenAI 兼容模型都可入职
+- **多员工并列**：DeepSeek、豆包、GPT、Claude、Gemini、Grok、Kimi 等任意 OpenAI 兼容模型都可入职
 - **每位员工独立**：自己的模型目录（可随商家更新迭代）、推理强度档位（不思考/低/中/高/超高/最高，真实传参）、自己的工作台目录
 - **真实执行**：员工用工具读文件、写文件、跑命令、联网搜索、抓网页，多步推进，交付文件 + 执行步骤 + token 用量全记录
 - **秘书监管**：任务从派发到交付全程留痕，失败、步数耗尽、工具错误如实记录，不代答、不换模型冒充
